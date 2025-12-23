@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Data & models
+data/creditcard.csv
+fraud_model.pkl
+scaler.pkl
+
+# OS
+.DS_Store
