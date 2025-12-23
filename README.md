@@ -201,7 +201,7 @@ streamlit run app.py
 
 ```
 
----
+-
 
 ## 🧠 Issues Faced & Fixes
 - **Python 3.14 incompatibility:** ML libraries not supported → fixed by using Python 3.12
